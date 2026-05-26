@@ -42,6 +42,20 @@
             android:layout_marginTop="20dp"
             android:text="Сфотографировать и определить ниваки" />
 
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/text_ai_response"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Здесь появится анализ сосны и рекомендации по ниваки..."
+                android:textColor="@android:color/black"
+                android:textSize="16sp" />
+        </ScrollView>
+
     </LinearLayout>
 
 
